@@ -1,0 +1,6 @@
+{
+  "name": "FinAnchor - Intelligent Personal Finance & Investment Advisor",
+  "description": "Secure financial planning platform with personalized asset allocation, AI assistant, hype checker, visual risk translator, and net worth portfolio tracker for Indian investors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
